@@ -11,7 +11,7 @@ Here we address the steps to migrate from an earlier version of the SDK to the l
 * [Log Level](#log-level)
 
 
-### Podfile
+## Podfile
 
 If you currently have version 4.x or 5.x of the SDK instrumented in your app, you will need to update your `Podfile`.
 
@@ -35,7 +35,7 @@ end
 
 For further options configuring your `Podfile` such as including kits please see the [Get the SDK](https://github.com/mparticle/mparticle-apple-sdk#get-the-sdk) section of our README or if you are building a multi-platform (iOS and tvOS) project see [Multi-platform configuration](https://github.com/mParticle/mparticle-apple-sdk/wiki/Multi-Platform-Podfile-configuration).
 
-### Kits
+## Kits
 
 Kits are now implemented as extensions to the mParticle SDK. Ergo, the wrapper to each kit is no longer deployed together with the core SDK, instead they are their own pod in [CocoaPods](https://cocoapods.org/?q=mparticle).
 
@@ -55,7 +55,7 @@ target '<Your Target>' do
 end
 ```
 
-### Kit Status and Retrieval Methods
+## Kit Status and Retrieval Methods
 
 The signature of the methods to verify the status of a kit and to retrieve a kit instance have changed to take a `NSNumber` representing the kit code. Previously those methods a raw value from the `MPKitInstance` enum.
 
@@ -64,7 +64,21 @@ The signature of the methods to verify the status of a kit and to retrieve a kit
 - (BOOL)isKitActive:(nonnull NSNumber *)kitCode;
 ```
 
-### Import Statement
+For example, in previous versions you would use:
+
+```objective-c
+BOOL kitActive = [[MParticle sharedInstance] isKitActive:MPKitInstanceBranchMetrics];
+```
+
+Now you would use:
+
+```objective-c
+BOOL kitActive = [[MParticle sharedInstance] isKitActive:@(MPKitInstanceBranchMetrics)];
+```
+
+This change was necessary due to the new architecture where kits are implemented as extensions to the core SDK.
+
+## Import Statement
 
 The `import` statement changes with version 6 of the SDK since it has been implemented as framework/module. The new syntax is:
 
@@ -103,7 +117,7 @@ You will now use:
 
 Or whichever other way is recommended by the 3rd party provider.
 
-### Log Level
+## Log Level
 
 If you are using the `.logLevel` property to control what gets logged to the Xcode console and are coding in Objective-C, you will need to make a small change. We have renamed the `MPLogLevel` enum to `MPILogLevel`. The renamed values are: `MPILogLevelNone`, `MPILogLevelError`, `MPILogLevelWarning`, `MPILogLevelDebug`, and `MPILogLevelVerbose`.
 

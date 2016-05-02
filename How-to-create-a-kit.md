@@ -1,6 +1,6 @@
 This page describes the process of creating a new kit.
 
-1. `$ git clone https://github.com/mParticle/mparticle-apple-integration-templatename && cd mparticle-apple-integration-templatename`
+1. `$ git clone https://github.com/mParticle/mparticle-apple-integration-sample && cd mparticle-apple-integration-sample`
 1. `$ ./rename.sh "NameOfKit"` (Note: rename.sh will delete itself. If you need to get it back, run `git reset --hard HEAD^`)
 1. Update `Podfile` to list your SDK as a dependency at the latest version.
 1. If the kit supports Carthage, update Cartfile with your SDK. (If not, use `git rm -r` to delete the following paths: `Cartfile`, `Examples/CarthageExample`, `mParticle-TemplateName.xcodeproj`)

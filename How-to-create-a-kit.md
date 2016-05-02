@@ -9,4 +9,4 @@ This page describes the process of creating a new kit.
 1. `MPKitSample.m` (now renamed) has the meat of the code. You'll need to update it, so that mParticle can forward events to your kit. See these docs for more info: [link](http://cocoadocs.org/docsets/mParticle-Apple-SDK/6.0.2/Classes/MParticle.html)
 1. Create a pull request from your fork into [mparticle-integrations/mparticle-apple-integration-sample](https://github.com/mparticle-integrations/mparticle-apple-integration-sample)
 
-Once the new kit is ready to be released, mParticle engineers will fetch the code from your fork, and push it to `https://github.com/mparticle-integrations/mparticle-apple-integration-nameofkit`, in coordination with a release of the [mParticle Apple SDK](https://github.com/mparticle/mparticle-apple-sdk).
+Once the new kit is ready, mParticle engineers will fetch the code from your fork, and push it to `https://github.com/mparticle-integrations/mparticle-apple-integration-nameofkit`, in coordination with a release of the [mParticle Apple SDK](https://github.com/mparticle/mparticle-apple-sdk).

@@ -10,7 +10,9 @@ Follow the steps below if you'd prefer to include the SDK manually, without a de
     - `App Store/mParticle_Apple_SDK.framework` - this *does not* contain the simulator architecture. Use this `.framework` when shipping to the App Store.
 
 3. Move `mParticle_Apple_SDK.framework` into your project directory. Note that the framework must be located in the same directory as your project (.xcodeproj or .xcworkspace), or in a nested directory.
+
 4. In Xcode navigate to the `Embedded Binaries` section under the **General** configuration tab of your project and add the `mParticle_Apple_SDK.framework`
+
 5. Add the following required dependencies to `Linked Frameworks and Libraries`:
     * `Accounts.framework`
     * `CoreGraphics.framework`
@@ -22,9 +24,11 @@ Follow the steps below if you'd prefer to include the SDK manually, without a de
     * `Security.framework`
     * `SystemConfiguration.framework`
     * `UIKit.framework`
+
 6. The following libraries should be included in your project, but can be marked as *optional*:
     * `AdSupport.framework`
     * `iAd.framework`
+
 7. The following library is *optional*:
     * `CoreLocation.framework` \- Include it if location tracking features are needed
 

@@ -2,10 +2,16 @@
 
 Follow the steps below if you'd prefer to include the SDK manually without a dependency manager:
 
-1. Navigate to the [releases section](https://github.com/mParticle/mparticle-apple-sdk-private/releases) and download the `mParticle_Apple_SDK.framework.zip` attached to the latest release.
-2. Extract the `.zip` and place the included `mParticle_Apple_SDK.framework` file in your project directory. Note that the framework should be located in the same directory as your project (.xcodeproj or .xcworkspace), or in a nested directory
-3. In Xcode go to the `Embedded Binaries` section under the **General** configuration tab of your project and add the `mParticle_Apple_SDK.framework`
-4. Add the following required dependencies to `Linked Frameworks and Libraries`:
+1. Navigate to the [releases section](https://github.com/mParticle/mparticle-apple-sdk-private/releases) and download the `manual-install.zip` attached to the latest release.
+
+2. The manual-install archive contains the following:
+
+- `Simulator/mParticle_Apple_SDK.framework` - this contains all valid architectures for both the simulator and physical devices
+- `App Store/mParticle_Apple_SDK.framework` - this *does not* contain the simulator architecture. You must use this `.framework` when shipping to the App Store.
+
+3. Move `mParticle_Apple_SDK.framework` file in your project directory. Note that the framework should be located in the same directory as your project (.xcodeproj or .xcworkspace), or in a nested directory
+4. In Xcode go to the `Embedded Binaries` section under the **General** configuration tab of your project and add the `mParticle_Apple_SDK.framework`
+5. Add the following required dependencies to `Linked Frameworks and Libraries`:
     * `Accounts.framework`
     * `CoreGraphics.framework`
     * `CoreTelephony.framework`
@@ -16,8 +22,12 @@ Follow the steps below if you'd prefer to include the SDK manually without a dep
     * `Security.framework`
     * `SystemConfiguration.framework`
     * `UIKit.framework`
-5. The following libraries should be included in your project, but can be marked as *optional*:
+6. The following libraries should be included in your project, but can be marked as *optional*:
     * `AdSupport.framework`
     * `iAd.framework`
-6. The following library is *optional*:
+7. The following library is *optional*:
     * `CoreLocation.framework` \- Include it if location tracking features are needed
+
+### Shipping the App Store
+
+You will receive an error if you attempt to submit to the App Store including `Simulator/mParticle_Apple_SDK.framework` - simply swap it out for `App Store/mParticle_Apple_SDK.framework` when you're ready to submit.

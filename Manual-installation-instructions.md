@@ -1,6 +1,6 @@
 ## Manual Installation
 
-Follow the steps below if you'd prefer to include the SDK manually without a dependency manager.  
+Follow the steps below if you'd prefer to include the SDK manually without a dependency manager:
 
 1. Navigate to the [releases section](https://github.com/mParticle/mparticle-apple-sdk-private/releases) and download the `mParticle_Apple_SDK.framework.zip` attached to the latest release.
 2. Extract the `.zip` and place the included `mParticle_Apple_SDK.framework` file in your project directory. Note that the framework should be located in the same directory as your project (.xcodeproj or .xcworkspace), or in a nested directory

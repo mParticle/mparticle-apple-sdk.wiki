@@ -1,14 +1,11 @@
-# mParticle Apple SDK
+## Manual Installation
 
-## Installation
+Follow the steps below if you'd prefer to include the SDK manually without a dependency manager.  
 
-This version of the mParticle-Apple-SDK has been deployed as a binary framework included with this documentation. The framework file name is `mParticle_Apple_SDK.framework` and can be found in the `mParticle_Apple_SDK_5.5.1` directory. This SDK is equivalent to release version 5.5.1 available on GitHub (https://github.com/mParticle/mparticle-apple-sdk/tree/5.5.1)
-
-### Manual Installation
-
-1. Place the the `mParticle_Apple_SDK.framework` file in your project directory. Note that the framework should be located in the same directory as your project (.xcodeproj or .xcworkspace) or in a nested directory
-2. In Xcode go to the `Embedded Binaries` section under the **General** configuration tab of your project and add the `mParticle_Apple_SDK.framework`
-3. Add the following required dependencies to `Linked Frameworks and Libraries`:
+1. Navigate to the [releases section of this repo](https://github.com/mParticle/mparticle-apple-sdk-private/releases) and download the `mParticle_Apple_SDK.framework.zip` attached to the latest release.
+2. Place the `mParticle_Apple_SDK.framework` file in your project directory. Note that the framework should be located in the same directory as your project (.xcodeproj or .xcworkspace), or in a nested directory
+3. In Xcode go to the `Embedded Binaries` section under the **General** configuration tab of your project and add the `mParticle_Apple_SDK.framework`
+4. Add the following required dependencies to `Linked Frameworks and Libraries`:
     * `Accounts.framework`
     * `CoreGraphics.framework`
     * `CoreTelephony.framework`
@@ -19,8 +16,8 @@ This version of the mParticle-Apple-SDK has been deployed as a binary framework 
     * `Security.framework`
     * `SystemConfiguration.framework`
     * `UIKit.framework`
-4. The following libraries should be included in your project, but can be marked as *optional*:
+5. The following libraries should be included in your project, but can be marked as *optional*:
     * `AdSupport.framework`
     * `iAd.framework`
-5. The following library is *optional*:
+6. The following library is *optional*:
     * `CoreLocation.framework` \- Include it if location tracking features are needed

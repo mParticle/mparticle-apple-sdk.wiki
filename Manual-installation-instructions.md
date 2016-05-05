@@ -32,6 +32,11 @@ Follow the steps below if you'd prefer to include the SDK manually, without a de
 7. The following library is *optional*:
     * `CoreLocation.framework` \- Include it if location tracking features are needed
 
+### Adding kits
+
+* Follow the manual install process for each kit - use the same version
+* Drag in MPKitFoo.h/m
+
 ### Submitting the App Store
 
 You will receive an error if you attempt to submit to the App Store including `Simulator/mParticle_Apple_SDK.framework` - simply swap it out for `App Store/mParticle_Apple_SDK.framework` when you're ready to submit.

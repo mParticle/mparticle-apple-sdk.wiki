@@ -36,17 +36,17 @@ Follow the steps below if you'd prefer to include the SDK manually, without a de
 
 If you would like to additionally include any kits there are several additional steps:
 
-#### Add `MPARTICLE_MANUAL_INSTALL` preprocessor macro
+#### 1. Add `MPARTICLE_MANUAL_INSTALL` preprocessor macro
 1. In your Xcode project, navigate to your target->Build Settings
 2. Search for "GCC_PREPROCESSOR_DEFINITIONS"
 3. Click the + button and add `MPARTICLE_MANUAL_INSTALL` to the list
 
-#### Navigate to the kit repository and download the latest code
+#### 2. Navigate to the kit repository and download the latest code
 1. [See here for all kit repositories](https://github.com/mparticle-integrations)
 2. Each repository contains a directory ie "MParticle-Localytics", which contains the code for the kit (typically MPKitFoo.h and .m).
 3. Download the latest code from step 2 and drag it into your project
 
-### Add the underlying SDK on which the kit depends
+### 3. Add the underlying SDK on which the kit depends
 
 This will typically involve downloading their framework and including it in your project along with adding any additional dependencies that don't overlap with mParticle's dependencies.
 

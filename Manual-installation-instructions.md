@@ -2,7 +2,7 @@
 
 Follow the steps below if you'd prefer to include the SDK manually, without a dependency manager: 
 
-1. Navigate to the [releases section](https://github.com/mParticle/mparticle-apple-sdk-private/releases) and download the `manual-install.zip` attached to the latest release.
+1. Navigate to the [releases section](https://github.com/mParticle/mparticle-apple-sdk/releases) and download the `manual-install.zip` attached to the latest release.
 
 2. The manual-install archive contains the following:
 

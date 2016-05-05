@@ -46,7 +46,7 @@ If you would like to additionally include any kits there are several additional 
 2. Each repository contains a directory ie "MParticle-Localytics", which contains the code for the kit (typically MPKitFoo.h and .m).
 3. Download the latest code from step 2 and drag it into your project
 
-### 3. Add the underlying SDK on which the kit depends
+#### 3. Add the underlying SDK on which the kit depends
 
 This will typically involve downloading their framework and including it in your project along with adding any additional dependencies that don't overlap with mParticle's dependencies.
 

@@ -6,31 +6,22 @@ Below you can find a multi-platform sample `Podfile` configuration targeting iOS
 
 ```ruby
 source 'https://github.com/CocoaPods/Specs.git'
+
 inhibit_all_warnings!
 
-# Replace with the name of your Xcode project name
-xcodeproj '<Your Xcode Project Name>'
-
-# Contains a list of all pods which are common among the platforms
-def include_common_pods
+# Replace with the name of your Xcode project name or a name of your choice
+abstract_target '<Your Xcode Project Name>' do
+    use_frameworks!
     pod 'mParticle-Apple-SDK', '~> 6'
-end
 
-# iOS app
-target :phoneApp do
     # Replace with the name of the iOS target in your Xcode project
-    link_with '<Your iOS Target>'
-    use_frameworks!
-    platform :ios, '8.0'
-    include_common_pods
-end
+    target '<Your iOS Target>' do
+        platform :ios, '8.0'
+    end
 
-# tvOS app
-target :tvApp do
     # Replace with the name of the tvOS target in your Xcode project
-    link_with '<Your tvOS Target>'
-    use_frameworks!
-    platform :tvos, '9.0'
-    include_common_pods
+    target '<Your tvOS Target>' do
+        platform :tvos, '9.0'
+    end
 end
 ```

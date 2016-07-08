@@ -1,19 +1,22 @@
 ## Manual Installation
 
-Follow the steps below if you'd prefer to include the SDK manually, without a dependency manager: 
+Follow the steps below if you'd prefer to include the SDK manually, without a dependency manager:
 
-1. Navigate to the [releases section](https://github.com/mParticle/mparticle-apple-sdk/releases) and download the `manual-install.zip` attached to the latest release.
+1. Add mParticle as a submodule of your project:
 
-2. The manual-install archive contains the following:
+    ```
+    git submodule add https://github.com/mParticle/mparticle-apple-sdk
+    ```
 
-    - `Simulator/mParticle_Apple_SDK.framework` - dynamic framework containing all valid architectures for both the simulator and physical devices.
-    - `App Store/mParticle_Apple_SDK.framework` - this *does not* contain the simulator architecture. Use this `.framework` when shipping to the App Store.
+    > If you prefer not to use submodules, you can simply copy the files into your repository.
 
-3. Move `mParticle_Apple_SDK.framework` into your project directory. Note that the framework must be located in the same directory as your project (.xcodeproj or .xcworkspace), or in a nested directory.
+2. Drag `mParticle-Apple-SDK.xcodeproj` into your project in Xcode
 
-4. In Xcode navigate to the `Embedded Binaries` section under the **General** configuration tab of your project and add the `mParticle_Apple_SDK.framework`
+3. In Xcode, navigate to the `Embedded Binaries` section under the **General** configuration tab of your project. Then drag in `mParticle_Apple_SDK.framework` from the `Products` directory
 
-5. Add the following required dependencies to `Linked Frameworks and Libraries`:
+    > There are two versions of the framework, one for iOS and the other for tvOS. You can tell them apart using Xcode's file inspector (<kbd>Command</kbd>+<kbd>Option</kbd>+<kbd>1</kbd>)
+
+4. Add the following required dependencies to `Linked Frameworks and Libraries`:
     * `Accounts.framework`
     * `CoreGraphics.framework`
     * `CoreTelephony.framework`
@@ -25,11 +28,11 @@ Follow the steps below if you'd prefer to include the SDK manually, without a de
     * `SystemConfiguration.framework`
     * `UIKit.framework`
 
-6. The following libraries should be included in your project, but can be marked as *optional*:
+5. The following libraries should be included in your project, but can be marked as *optional*:
     * `AdSupport.framework`
     * `iAd.framework`
 
-7. The following library is *optional*:
+6. The following library is *optional*:
     * `CoreLocation.framework` \- Include it if location tracking features are needed
 
 ### Adding kits
@@ -43,13 +46,9 @@ If you would like to additionally include any kits there are several additional 
 
 #### 2. Navigate to the kit repository and download the latest code
 1. [See here for all kit repositories](https://github.com/mparticle-integrations)
-2. Each repository contains a directory ie "MParticle-Localytics", which contains the code for the kit (typically MPKitFoo.h and .m).
+2. Each repository contains a directory i.e. "mParticle-Localytics", which contains the code for the kit (typically MPKitFoo.h and .m).
 3. Download the latest code from step 2 and drag it into your project
 
 #### 3. Add the underlying SDK on which the kit depends
 
 This will typically involve downloading their framework and including it in your project along with adding any additional dependencies that don't overlap with mParticle's dependencies.
-
-### Submitting the App Store
-
-You will receive an error if you attempt to submit to the App Store including `Simulator/mParticle_Apple_SDK.framework` - simply swap it out for `App Store/mParticle_Apple_SDK.framework` when you're ready to submit.

@@ -21,6 +21,7 @@ Package managers such as CocoaPods and Carthage should take care of adding the r
 2. The following libraries should be included in your project, but can be marked as *optional*:
     * `AdSupport.framework`
     * `iAd.framework`
+    * `UserNotifications.framework`
 3. The following library is *optional*:
     * `CoreLocation.framework` – Include it if location tracking features are needed
 

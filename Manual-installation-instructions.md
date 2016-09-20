@@ -31,6 +31,7 @@ Follow the steps below if you'd prefer to include the SDK manually, without a de
 5. The following libraries should be included in your project, but can be marked as *optional*:
     * `AdSupport.framework`
     * `iAd.framework`
+    * `UserNotifications.framework`
 
 6. The following library is *optional*:
     * `CoreLocation.framework` \- Include it if location tracking features are needed
@@ -46,7 +47,7 @@ If you would like to additionally include any kits there are several additional 
 
 #### 2. Navigate to the kit repository and download the latest code
 1. [See here for all kit repositories](https://github.com/mparticle-integrations)
-2. Each repository contains a directory i.e. "mParticle-Localytics", which contains the code for the kit (typically MPKitFoo.h and .m).
+2. Each repository contains a directory e.g. "mParticle-Localytics", which contains the code for the kit (typically MPKitFoo.h and .m).
 3. Download the latest code from step 2 and drag it into your project
 
 #### 3. Add the underlying SDK on which the kit depends

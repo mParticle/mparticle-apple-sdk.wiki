@@ -1,5 +1,12 @@
 # Migration Guide
 
+### Migrating to Version 7
+
+Version 7 of the Apple SDK contains multiple breaking API changes as well as IDSync, mParticle's cross-device identity framework. Please reference our doc site for a migration guide and updated identity API documentation:
+
+- [Migration guide](https://docs.mparticle.com/developers/sdk/ios/getting-started/#upgrade-to-version-7-of-the-sdk)
+- [Identity API](https://docs.mparticle.com/developers/sdk/ios/identity)
+
 ### Migrating From Version 4 or 5 to Version 6
 
 Here we address the steps to migrate from an earlier version of the SDK to the latest one.

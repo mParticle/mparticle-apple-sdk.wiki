@@ -17,7 +17,7 @@ Follow the steps below if you'd prefer to include the SDK manually, without a de
     > There are two versions of the framework, one for iOS and the other for tvOS. You can tell them apart using Xcode's file inspector (<kbd>Command</kbd>+<kbd>Option</kbd>+<kbd>1</kbd>)
 
 4. Add the following required dependencies to `Linked Frameworks and Libraries`:
-    * `Accounts.framework`
+    * `AdSupport.framework`
     * `CoreGraphics.framework`
     * `CoreTelephony.framework`
     * `Foundation.framework`
@@ -29,7 +29,6 @@ Follow the steps below if you'd prefer to include the SDK manually, without a de
     * `UIKit.framework`
 
 5. The following libraries should be included in your project, but can be marked as *optional*:
-    * `AdSupport.framework`
     * `iAd.framework`
     * `UserNotifications.framework`
 
